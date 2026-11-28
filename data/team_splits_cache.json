@@ -1,42 +1,12 @@
 {
-  "generated_at": "2026-11-27 20:32",
-  "window_30_start": "2026-10-28",
-  "window_30_end": "2026-11-27",
-  "window_7_start": "2026-11-20",
-  "window_7_end": "2026-11-27",
+  "generated_at": "2026-11-28 19:25",
+  "window_30_start": "2026-10-29",
+  "window_30_end": "2026-11-28",
+  "window_7_start": "2026-11-21",
+  "window_7_end": "2026-11-28",
   "teams_30": {
-    "RHP": {
-      "MIL": {
-        "woba": 0.25,
-        "k_pct": 28.0,
-        "pa": 25,
-        "woba_rank": 2,
-        "k_pct_rank": 1
-      },
-      "TB": {
-        "woba": 0.184,
-        "k_pct": 16.1,
-        "pa": 31,
-        "woba_rank": 1,
-        "k_pct_rank": 2
-      }
-    },
-    "LHP": {
-      "MIL": {
-        "woba": 0.341,
-        "k_pct": 27.3,
-        "pa": 11,
-        "woba_rank": 2,
-        "k_pct_rank": 2
-      },
-      "TB": {
-        "woba": 0.3,
-        "k_pct": 33.3,
-        "pa": 3,
-        "woba_rank": 1,
-        "k_pct_rank": 1
-      }
-    }
+    "RHP": {},
+    "LHP": {}
   },
   "teams_7": {
     "RHP": {},
